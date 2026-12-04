@@ -1,4 +1,4 @@
-## UDP Chat
+## 🫧 UDP Chat
 
 ### Features
 - Server auto picks a free port and prints its IP adrress along with port.
@@ -29,8 +29,6 @@ Linux:
 - g++ -std=c++20 -Wall -Wextra -pthread client.cpp -o client
 
 ![Windows_test1](images/win_chat_test.png)
-
-![Linux_test1](images/Linux_test1.png)
 
 ![Compiler_explorer](images/client_O0Build.png)
 
