@@ -28,8 +28,6 @@ Linux:
 - g++ -std=c++20 -Wall -Wextra -pthread server.cpp -o server
 - g++ -std=c++20 -Wall -Wextra -pthread client.cpp -o client
 
-![Windows_test1](images/win_chat_test.png)
+![Windows_test1](assets/images/win_chat_test.png)
 
-![Compiler_explorer](images/client_O0Build.png)
-
-![Compiler_explorer](images/client_O2Build.png)
+![Compiler_explorer](assets/images/client_O2Build.png)
